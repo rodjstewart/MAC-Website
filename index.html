@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moruya Aero Club</title>
+<meta name="description" content="Moruya Aero Club - supporting local aviation, pilots, and enthusiasts on the NSW South Coast.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>html{scroll-behavior:smooth}.hero{background:linear-gradient(rgba(10,25,60,.78),rgba(10,25,60,.85)),url('Images/PXL_20261016_231117660.jpg') center/cover}
+  .newsletter-bg{
+  background:
+    linear-gradient(rgba(224,242,254,.52), rgba(224,242,254,.58)),
+    url('Images/PXL_20241013_033314640.jpg') center/cover no-repeat;
+}
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+<header class="hero text-white">
+  <div class="max-w-5xl mx-auto px-6 py-20 text-center">
+    <img src="Images/logo.jpg" alt="Moruya Aero Club logo" class="h-28 w-28 object-contain rounded-full bg-white p-1 mx-auto mb-6 shadow-lg">
+    <h1 class="text-4xl md:text-6xl font-bold tracking-tight">Moruya Aero Club</h1>
+    <p class="mt-4 text-lg md:text-xl text-sky-200 max-w-2xl mx-auto">Welcome to Moruya Aero Club &mdash; supporting local aviation, pilots, and enthusiasts on the NSW South Coast.</p>
+    <a href="#join" class="inline-flex items-center gap-2 mt-8 bg-sky-400 hover:bg-sky-300 text-slate-900 font-semibold px-6 py-3 rounded-full transition"><i data-lucide="plane"></i> Get Involved</a>
+  </div>
+</header>
+
+<main>
+<section id="join" class="max-w-5xl mx-auto px-6 py-16">
+  <h2 class="text-3xl font-bold text-blue-950 text-center mb-10">Join &amp; Connect</h2>
+  <div class="grid md:grid-cols-2 gap-6">
+    <a href="https://www.zeffy.com/en-AU/ticketing/moruya-aero-clubs-memberships" target="_blank" rel="noopener" class="group block bg-blue-950 text-white rounded-2xl p-8 shadow-lg hover:-translate-y-1 hover:shadow-xl transition">
+      <i data-lucide="id-card" class="w-10 h-10 text-sky-300"></i>
+      <h3 class="text-2xl font-semibold mt-4">Become a Member / Renew Membership</h3>
+      <p class="mt-2 text-sky-100">Join the club or renew your membership online via Zeffy.</p>
+      <span class="inline-flex items-center gap-2 mt-5 bg-sky-400 text-slate-900 font-semibold px-5 py-2 rounded-full">Join now <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+    </a>
+    <a href="https://www.facebook.com/MoruyaAeroClub/" target="_blank" rel="noopener" class="group block bg-white border border-slate-200 rounded-2xl p-8 shadow hover:-translate-y-1 hover:shadow-xl transition">
+      <i data-lucide="facebook" class="w-10 h-10 text-blue-600"></i>
+      <h3 class="text-2xl font-semibold mt-4 text-blue-950">Follow Us on Facebook</h3>
+      <p class="mt-2 text-slate-600">News, photos and events from our community.</p>
+      <span class="inline-flex items-center gap-2 mt-5 bg-blue-600 text-white font-semibold px-5 py-2 rounded-full">Visit page <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+    </a>
+  </div>
+</section>
+
+<!-- <section class="bg-sky-100"> -->
+<section class="newsletter-bg">
+  <div class="max-w-3xl mx-auto px-6 py-16">
+    <div class="bg-white rounded-2xl shadow-lg p-8">
+      <div class="flex items-center gap-3 mb-4"><i data-lucide="mail" class="text-blue-700"></i><h2 class="text-2xl font-bold text-blue-950">Sign up for our newsletter</h2></div>
+      <div>
+        <div data-zeffy-embed data-form-url="/en-AU/embed/newsletter-form/sign-up-for-our-newsletter-4629"></div>
+        <div data-zeffy-embed-fallback style="display:none;">
+          <div style="position:relative;overflow:hidden;height:280px;width:100%;">
+            <iframe title="Signup form powered by Zeffy" style="position: absolute; border: 0; top:0;left:0;bottom:0;right:0;width:100%;height:100%" data-zeffy-embed-src="https://www.zeffy.com/en-AU/embed/newsletter-form/sign-up-for-our-newsletter-4629" allowTransparency="true"></iframe>
+          </div>
+        </div>
+        <script
+          src="https://www.zeffy.com/embed/v2/zeffy-embed.js"
+          onerror="document.querySelectorAll('[data-zeffy-embed-fallback]').forEach(function(el){el.style.display='block';el.querySelectorAll('iframe[data-zeffy-embed-src]').forEach(function(f){f.src=f.getAttribute('data-zeffy-embed-src');});});">
+        </script>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-blue-950 text-slate-200">
+  <div class="max-w-5xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-8">
+    <div>
+      <h2 class="text-xl font-semibold text-white mb-3">Contact Us</h2>
+      <p class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i> General enquiries: <a class="text-sky-300 hover:underline" href="mailto:secretary@moruyaaeroclub.com.au">secretary@moruyaaeroclub.com.au</a></p>
+      <p class="flex items-center gap-2 mt-2"><i data-lucide="globe" class="w-4 h-4"></i> Web page enquiries: <a class="text-sky-300 hover:underline" href="mailto:webadmin@moruyaaeroclub.com.au">webadmin@moruyaaeroclub.com.au</a></p>
+    </div>
+    <div class="md:text-right text-sm text-slate-400 self-end">&copy; <span id="yr"></span> Moruya Aero Club &middot; NSW South Coast</div>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();lucide.createIcons();</script>
+</body>
+</html>
